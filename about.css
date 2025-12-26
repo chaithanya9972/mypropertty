@@ -1,0 +1,225 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.color{
+color: rgba(209, 213, 219) !important;
+
+
+}
+.background{
+
+    background-color:rgb(54, 57, 59) !important;
+}
+
+.bordercolor{
+    border: 1px solid #13b6441f !important;
+}
+
+.who-we-are{
+
+      color: #b89b80 !important;
+      border: 1px solid #b89b8040 !important;
+      
+      
+      
+      
+    }
+    .about{
+         font-style: italic;
+      font-weight: 600;
+/* font-size: 72px; */
+font-size: clamp(30px, 6vw, 72px);
+
+line-height: 100%;
+letter-spacing: 0px;
+color: rgba(209, 213, 219, 1) ;
+        
+
+    }
+
+    .myproperty {
+      color: #b89b80;
+      font-style: italic;
+      font-weight: 600;
+       font-size: clamp(30px, 6vw, 72px);
+/* font-size: 72px; */
+
+line-height: 100%;
+letter-spacing: 0px;
+    }
+
+    
+
+    .about-text {
+      
+    font-family: Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.8;
+color:rgb(255,255,255,1) ;
+ font-family: Manrope;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 180%;
+letter-spacing: 0px;
+}
+
+
+/* section3 */
+.backgroundsection3{
+  background-color: rgb(44, 44, 75);
+
+}
+.ouradvantages{
+  color: #b89b80;
+
+
+}
+.hr{
+  
+  background-color: rgba(185, 153, 128, 1);
+      display: inline-block;}
+
+   .whychoose{
+       font-family: Playfair Display;
+font-weight: 500;
+font-style: Medium;
+font-size: 48px;
+color: azure;
+
+line-height: 40px;
+letter-spacing: -1.5px;
+
+   }
+   .us{
+    
+ color:rgba(141, 147, 196, 1);
+ font-style: italic;
+   }
+   .whychoose-p{
+    
+    font-family: Manrope;
+font-weight: 200;
+font-style: Light;
+font-size: 20px;
+
+line-height: 180%;
+letter-spacing: 0px;
+text-align: center;
+opacity: 1;
+border-left: 1px solid #b89b80;;
+   }
+
+   .custumcard{
+    background-color: rgba(30, 32, 48, 1) !important;
+    color:  rgba(156, 163, 175, 1) !important;
+    font-family: Manrope;
+font-weight: 300;
+font-style: Light;
+font-size: 16px;
+
+line-height: 180%;
+letter-spacing: 0px;
+vertical-align: middle;
+   background-image: radial-gradient(
+  circle at top right,
+  rgba(71, 58, 49, 0.35)5%,
+  rgba(30, 32, 48, 1) 15%,
+  transparent 50%) !important;
+
+
+
+
+
+}
+.cardborder{
+  border:1px solid rgba(255, 255, 255, 0.05) !important;
+    background-image: radial-gradient(
+  circle at top right,
+  rgba(71, 58, 49, 0.35)5%,
+  rgba(30, 32, 48, 1) 15%,
+  transparent 50%) !important;
+
+}
+.ready-to-build{
+   font-family: Playfair Display;
+font-weight: 500;
+font-style: Medium;
+font-size: 48px;
+
+line-height: 60px;
+letter-spacing: -1.5px;
+
+color: aliceblue;
+}
+.ready-to-build-p{
+   
+    font-family: Manrope;
+font-weight: 300;
+font-style: Light;
+font-size: 20px;
+
+line-height: 180%;
+letter-spacing: 0px;
+text-align: center;
+
+opacity: 1;
+}
+
+.footer{
+  background: rgba(24, 27, 60, 1);
+
+}
+.footercolor{
+  color: rgba(156, 163, 175, 1);
+
+}
+.section{
+  
+ background: linear-gradient(to bottom, rgb(44, 44, 75),rgba(134, 107, 85, 1));
+}
+
+@media (max-width: 576px) {
+
+  .about {
+    font-size: 32px;
+  }
+
+  .myproperty {
+    font-size: 36px;
+  }
+
+  .whychoose {
+    font-size: 24px;
+  }
+
+  .custumcard {
+    max-width: 100% !important;
+  }
+
+  .footer {
+    text-align: center;
+  }
+
+  .navbar-nav {
+    flex-direction: column !important;
+    gap: 10px;
+  }
+}
+@media (max-width: 768px) {
+
+  .about-text {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .ready-to-build {
+    font-size: 22px;
+  }
+  
+}
+
